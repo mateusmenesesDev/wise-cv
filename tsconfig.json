@@ -1,0 +1,11 @@
+{
+    "$schema": "https://json.schemastore.org/tsconfig",
+    "references": [],
+    "compilerOptions": {
+      "baseUrl": ".",
+      "paths": {
+        "apps/*": ["apps/api/src"],
+        "@repo/*": ["packages/*/src"]
+      }
+    }
+  }
